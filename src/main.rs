@@ -29,7 +29,6 @@ const ECOSYSTEM_REPOS: &[&str] = &[
     "yggsync",
     "yggdocs",
     "yggterm",
-    "yggtopo",
 ];
 const ANDROID_REPOS: &[&str] = &["yggcli", "yggclient", "yggsync", "yggdocs"];
 
